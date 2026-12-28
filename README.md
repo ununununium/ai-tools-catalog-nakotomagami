@@ -1,6 +1,6 @@
 # AI Tools Catalog
 
-A curated catalog of **484 AI tools** across 15 categories — discover the best AI-powered tools for coding, design, 3D, audio/video, productivity, robotics, science, infrastructure, education, and more.
+A curated catalog of **485 AI tools** across 15 categories — discover the best AI-powered tools for coding, design, 3D, audio/video, productivity, robotics, science, infrastructure, education, and more.
 
 **[Live Demo](https://arturas.digital/lab/ai-tools-catalog/)**
 
@@ -15,7 +15,7 @@ A curated catalog of **484 AI tools** across 15 categories — discover the best
 | **Productivity** | 78 | AI assistants, search, writing, agents, research, automation |
 | **Coding & Dev** | 68 | Code completion, IDEs, browser agents, agent frameworks, testing |
 | **UI & Design** | 60 | Design-to-code, image generation, photo editing, prototyping |
-| **Audio & Video** | 57 | Music gen, voice AI, video editing, avatars, TTS |
+| **Audio & Video** | 58 | Music gen, voice AI, video editing, avatars, TTS |
 | **3D & Motion** | 54 | 3D generation, architecture, Blender tools, mocap, NeRF |
 | **Robotics & Physical AI** | 38 | Humanoids, drones, autonomous vehicles, surgery, simulation, agriculture |
 | **Game Dev** | 27 | Sprites, NPC AI, level gen, game audio, game engines |
@@ -56,7 +56,7 @@ Open [http://localhost:3000](http://localhost:3000) to view the catalog.
 
 ```
 ├── data/
-│   └── tools.json            # All 484 tool entries
+│   └── tools.json            # All 485 tool entries
 ├── modules/
 │   └── catalog/
 │       ├── components/       # UI components
